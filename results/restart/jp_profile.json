@@ -1,0 +1,59 @@
+{
+ "phase": "jp_goal",
+ "source": "af83ef45c8b4e28df2affcec2478d2afd946e415abe39e1a913cc756906cd6c1",
+ "time_table": "7d3214d74b636c364243825f4e632abc05705b187f33f4461ce3a0ff514d8085",
+ "omit_one_pct": [
+  13.760980709562265,
+  14.238408186731721
+ ],
+ "least_when_omitting": "t2_TV004C5",
+ "most_when_omitting": "t2_TW006C8",
+ "by_field": {
+  "neval": {
+   "rule": 1451486.406372549,
+   "learned": 1154330.2980392156,
+   "reduction_pct": 20.472538153213893
+  },
+  "nprobe": {
+   "rule": 4714510.592156863,
+   "learned": 3843778.6975490195,
+   "reduction_pct": 18.46918948610291
+  },
+  "decisions": {
+   "rule": 3647.7367647058823,
+   "learned": 2836.866666666667,
+   "reduction_pct": 22.229402787089438
+  },
+  "actual": {
+   "rule": 4.268928550244435,
+   "learned": 3.6717612719107944,
+   "reduction_pct": 13.988692275007676
+  },
+  "prep": {
+   "rule": 0.6882197040674738,
+   "learned": 0.6896540699007364,
+   "reduction_pct": -0.20841685072154892
+  },
+  "solver": {
+   "rule": 3.503373293333333,
+   "learned": 2.9044957129411766,
+   "reduction_pct": 17.094312545333878
+  },
+  "scoring": {
+   "rule": 0.0053626383333333335,
+   "learned": 0.07186553225490196,
+   "reduction_pct": -1240.1152154564832
+  }
+ },
+ "largest_absolute_savings": [
+  [
+   "t2_TV004C5",
+   11.59081739996327
+  ],
+  [
+   "t2_TS016C8",
+   11.246965099999215
+  ]
+ ],
+ "fraction_two": 0.037493653211506155
+}

@@ -1,0 +1,131 @@
+{
+ "fastest_no_learning": "H",
+ "references": {
+  "F": {
+   "saving": 0.641764558330566,
+   "actual_pct": 22.98994735680475,
+   "ci": [
+    0.26846477566597304,
+    1.0620657666304127
+   ],
+   "includes_zero": false,
+   "base_hit": 0.9333333333333333,
+   "T_hit": 0.9566666666666667,
+   "cost": {
+    "existing_cache": {
+     "K": 684.4726628952194,
+     "break_even": 1067,
+     "amortized_per_unique": 70.59700250485717,
+     "gain_pct_per_unique": -2428.998135012122,
+     "total_base": 837.4502320997416,
+     "total_new": 1329.3935274957912,
+     "net_seconds": -491.9432953960496,
+     "gain_pct_all": -58.74298872215946,
+     "favorable_limit": 645,
+     "conservative_limit": 2550
+    },
+    "from_raw": {
+     "K": 709.1007358952193,
+     "break_even": 1105,
+     "amortized_per_unique": 73.05980980485717,
+     "gain_pct_per_unique": -2517.2233407234507,
+     "total_base": 837.4502320997416,
+     "total_new": 1354.021600495791,
+     "net_seconds": -516.5713683960495,
+     "gain_pct_all": -61.683828912537095,
+     "favorable_limit": 668,
+     "conservative_limit": 2642
+    },
+    "with_dev": {
+     "K": 1059.8097411952913,
+     "break_even": 1652,
+     "amortized_per_unique": 108.13071033486436,
+     "gain_pct_per_unique": -3773.5690620234673,
+     "total_base": 837.4502320997416,
+     "total_new": 1704.730605795863,
+     "net_seconds": -867.2803736961215,
+     "gain_pct_all": -103.56201962253766,
+     "favorable_limit": 998,
+     "conservative_limit": 3948
+    },
+    "task_seconds_sum": {
+     "K": 4056.68336830067,
+     "break_even": 6322,
+     "amortized_per_unique": 407.81807304540223,
+     "gain_pct_per_unique": -14509.276733599274,
+     "total_base": 837.4502320997416,
+     "total_new": 4701.604232901242,
+     "net_seconds": -3864.1540008015,
+     "gain_pct_all": -461.4189420083979,
+     "favorable_limit": 3820,
+     "conservative_limit": 15111
+    }
+   },
+   "incl_reference_pct": -51.67414010174253
+  },
+  "H": {
+   "saving": 0.6020593993330845,
+   "actual_pct": 21.878783297852273,
+   "ci": [
+    0.17613744175067414,
+    1.1300782282035695
+   ],
+   "includes_zero": false,
+   "base_hit": 0.9333333333333332,
+   "T_hit": 0.9566666666666667,
+   "cost": {
+    "existing_cache": {
+     "K": 684.4726628952194,
+     "break_even": 1137,
+     "amortized_per_unique": 70.59700250485717,
+     "gain_pct_per_unique": -2465.4885896518986,
+     "total_base": 825.5386844004971,
+     "total_new": 1329.3935274957912,
+     "net_seconds": -503.8548430952941,
+     "gain_pct_all": -61.03346246713941,
+     "favorable_limit": 606,
+     "conservative_limit": 3887
+    },
+    "from_raw": {
+     "K": 709.1007358952193,
+     "break_even": 1178,
+     "amortized_per_unique": 73.05980980485717,
+     "gain_pct_per_unique": -2554.986780828311,
+     "total_base": 825.5386844004971,
+     "total_new": 1354.021600495791,
+     "net_seconds": -528.482916095294,
+     "gain_pct_all": -64.01673550635319,
+     "favorable_limit": 628,
+     "conservative_limit": 4026
+    },
+    "with_dev": {
+     "K": 1059.8097411952913,
+     "break_even": 1761,
+     "amortized_per_unique": 108.13071033486436,
+     "gain_pct_per_unique": -3829.4600862970506,
+     "total_base": 825.5386844004971,
+     "total_new": 1704.730605795863,
+     "net_seconds": -879.191921395366,
+     "gain_pct_all": -106.49917902197785,
+     "favorable_limit": 938,
+     "conservative_limit": 6017
+    },
+    "task_seconds_sum": {
+     "K": 4056.68336830067,
+     "break_even": 6739,
+     "amortized_per_unique": 407.81807304540223,
+     "gain_pct_per_unique": -14720.071333479353,
+     "total_base": 825.5386844004971,
+     "total_new": 4701.604232901242,
+     "net_seconds": -3876.0655485007446,
+     "gain_pct_all": -469.51955392805456,
+     "favorable_limit": 3590,
+     "conservative_limit": 23032
+    }
+   },
+   "incl_reference_pct": -53.50320267136458
+  }
+ },
+ "cost_record": "41c2b813568ddebb6161851ec5bdb2e712dc8677b0a0846cf052b2415787dae8",
+ "goal_table": "6a8f77532e5e66efbb70d4a6b77f0b7f39021e7dd1331752e69401512213227e"
+}

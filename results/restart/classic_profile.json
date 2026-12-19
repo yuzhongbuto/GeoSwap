@@ -1,0 +1,59 @@
+{
+ "phase": "classic_goal",
+ "source": "6a8f77532e5e66efbb70d4a6b77f0b7f39021e7dd1331752e69401512213227e",
+ "time_table": "5c65a36e601a6cf126a85752c1739fa897738ac4a46e879f1fb33d06b423bbe4",
+ "omit_one_pct": [
+  14.864302434295862,
+  26.8656949544269
+ ],
+ "least_when_omitting": "mao",
+ "most_when_omitting": "trousers",
+ "by_field": {
+  "neval": {
+   "rule": 1023273.9933333333,
+   "learned": 711344.54,
+   "reduction_pct": 30.483473181725017
+  },
+  "nprobe": {
+   "rule": 3139966.49,
+   "learned": 2262347.35,
+   "reduction_pct": 27.949952421307533
+  },
+  "decisions": {
+   "rule": 2659.4066666666668,
+   "learned": 1827.1866666666667,
+   "reduction_pct": 31.29344640784536
+  },
+  "actual": {
+   "rule": 2.7517956146683233,
+   "learned": 2.1497362153352393,
+   "reduction_pct": 21.878783297852255
+  },
+  "prep": {
+   "rule": 0.1915769223352739,
+   "learned": 0.19180113233587084,
+   "reduction_pct": -0.1170339296945988
+  },
+  "solver": {
+   "rule": 2.511916801,
+   "learned": 1.9096848676666665,
+   "reduction_pct": 23.97499523445934
+  },
+  "scoring": {
+   "rule": 0.0032719229999999995,
+   "learned": 0.045381978999999996,
+   "reduction_pct": -1287.012438862406
+  }
+ },
+ "largest_absolute_savings": [
+  [
+   "mao",
+   2.51627681334503
+  ],
+  [
+   "marques",
+   1.4502791533207833
+  ]
+ ],
+ "fraction_two": 0.6588313330976421
+}

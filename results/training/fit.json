@@ -1,0 +1,15 @@
+{
+ "seed": 31861011,
+ "steps": 1200,
+ "batch": 64,
+ "cases": 298,
+ "with_states": 296,
+ "states": 18944,
+ "useful": 6436,
+ "parameters": 2833,
+ "torch": "2.5.1+cu121",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "fit": 5.388254399993457,
+ "elapsed": 9.658386199967936
+}

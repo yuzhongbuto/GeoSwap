@@ -1,0 +1,14 @@
+/build/
+/runs/
+/data/classic/
+/data/converted/
+/sparrow/driver/target/
+__pycache__/
+*.py[cod]
+*.exe
+*.obj
+.venv/
+.env
+.vscode/
+.idea/
+*.pdb

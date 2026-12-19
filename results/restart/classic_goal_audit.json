@@ -1,0 +1,44 @@
+{
+ "phase": "classic_goal",
+ "freeze": "16bc527ff78527fe40df6a44d0627a05fb496bf8d60e87a2107c283f11f02cf5",
+ "source": "981fc09f1de72b0fe95aead29fd49def097bfe912548a18e7cf726f145af13e9",
+ "script": "47bf71ebd57dfa3c5945d30c8e791595867b4d1e08534755db5302fd2ed68dfa",
+ "layout": "9119896d1f586e92ffa0125a71617ef6f4bce9574e3458a0e993d1078732a978",
+ "trials": "46a325de4e8a56b46ef40456d2a83eb88521080e74293951a9b933c074649228",
+ "counts": {
+  "F": {
+   "n": 300,
+   "hit": 280,
+   "late": 0,
+   "events": 16606,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 24957.24928247631,
+   "total_time": 837.4502320997417
+  },
+  "H": {
+   "n": 300,
+   "hit": 280,
+   "late": 0,
+   "events": 16354,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 24954.416863433635,
+   "total_time": 825.538684400497
+  },
+  "T": {
+   "n": 300,
+   "hit": 287,
+   "late": 0,
+   "events": 16673,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 24939.63227197782,
+   "total_time": 644.9208646005718
+  }
+ },
+ "pairs": 300,
+ "solutions": 900,
+ "max_boundary": 1.924490788951516e-09,
+ "max_overlap": 0.0
+}

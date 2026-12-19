@@ -1,0 +1,44 @@
+{
+ "phase": "jp_goal",
+ "freeze": "16bc527ff78527fe40df6a44d0627a05fb496bf8d60e87a2107c283f11f02cf5",
+ "source": "e689096646b6c0d2cb79a223249316cef68b3203801affa593e201474cda691f",
+ "script": "47bf71ebd57dfa3c5945d30c8e791595867b4d1e08534755db5302fd2ed68dfa",
+ "layout": "9119896d1f586e92ffa0125a71617ef6f4bce9574e3458a0e993d1078732a978",
+ "trials": "dc07aaed99ea8ee1276fed118bf43aa7350ec3cc90aff3c89200df1306324563",
+ "counts": {
+  "F": {
+   "n": 2040,
+   "hit": 1820,
+   "late": 0,
+   "events": 170346,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 179711.31529543022,
+   "total_time": 9199.982290297397
+  },
+  "H": {
+   "n": 2040,
+   "hit": 1840,
+   "late": 0,
+   "events": 166474,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 179735.2699113624,
+   "total_time": 8708.614242498646
+  },
+  "T": {
+   "n": 2040,
+   "hit": 1918,
+   "late": 0,
+   "events": 166727,
+   "no_rank": 3,
+   "no_raw": 0,
+   "total_u": 179881.24976551894,
+   "total_time": 7490.392994698021
+  }
+ },
+ "pairs": 2040,
+ "solutions": 6120,
+ "max_boundary": 4.999947122996673e-10,
+ "max_overlap": 0.0
+}

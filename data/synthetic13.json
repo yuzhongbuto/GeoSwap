@@ -1,0 +1,206 @@
+{
+ "name": "synthetic13",
+ "strip_height": 60.0,
+ "items": [
+  {
+   "id": 0,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      12,
+      0.0
+     ],
+     [
+      12,
+      14.0
+     ],
+     [
+      9,
+      16
+     ],
+     [
+      0.0,
+      16
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0
+   ]
+  },
+  {
+   "id": 7,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      13,
+      0.0
+     ],
+     [
+      13,
+      13.0
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      0.0,
+      15
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0,
+    180
+   ]
+  },
+  {
+   "id": 14,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      14,
+      0.0
+     ],
+     [
+      14,
+      12.0
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      0.0,
+      14
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0,
+    90,
+    180,
+    270
+   ]
+  },
+  {
+   "id": 21,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      15,
+      0.0
+     ],
+     [
+      15,
+      11.0
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      0.0,
+      13
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0
+   ]
+  },
+  {
+   "id": 28,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      16,
+      0.0
+     ],
+     [
+      16,
+      10.0
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      0.0,
+      12
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0,
+    180
+   ]
+  },
+  {
+   "id": 35,
+   "demand": 2,
+   "shape": {
+    "type": "simple_polygon",
+    "data": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17,
+      0.0
+     ],
+     [
+      17,
+      9.0
+     ],
+     [
+      14,
+      11
+     ],
+     [
+      0.0,
+      11
+     ]
+    ]
+   },
+   "allowed_orientations": [
+    0,
+    90,
+    180,
+    270
+   ]
+  }
+ ]
+}

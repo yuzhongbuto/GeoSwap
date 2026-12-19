@@ -1,0 +1,131 @@
+{
+ "fastest_no_learning": "H",
+ "references": {
+  "F": {
+   "saving": 0.8380339684310671,
+   "actual_pct": 18.582528114237412,
+   "ci": [
+    0.669244595884657,
+    1.0089312995728374
+   ],
+   "includes_zero": false,
+   "base_hit": 0.8921568627450981,
+   "T_hit": 0.9401960784313725,
+   "cost": {
+    "existing_cache": {
+     "K": 684.4726628952194,
+     "break_even": 817,
+     "amortized_per_unique": 4.342812902200225,
+     "gain_pct_per_unique": 3.702658973248163,
+     "total_base": 9199.982290297397,
+     "total_new": 8174.86565759324,
+     "net_seconds": 1025.1166327041576,
+     "gain_pct_all": 11.142593543742773,
+     "favorable_limit": 679,
+     "conservative_limit": 1023
+    },
+    "from_raw": {
+     "K": 709.1007358952193,
+     "break_even": 847,
+     "amortized_per_unique": 4.366958071808068,
+     "gain_pct_per_unique": 3.1672650513278167,
+     "total_base": 9199.982290297397,
+     "total_new": 8199.49373059324,
+     "net_seconds": 1000.4885597041578,
+     "gain_pct_all": 10.874896582782622,
+     "favorable_limit": 703,
+     "conservative_limit": 1060
+    },
+    "with_dev": {
+     "K": 1059.8097411952913,
+     "break_even": 1265,
+     "amortized_per_unique": 4.710790429945394,
+     "gain_pct_per_unique": -4.456858435734579,
+     "total_base": 9199.982290297397,
+     "total_new": 8550.202735893312,
+     "net_seconds": 649.7795544040857,
+     "gain_pct_all": 7.062834839251419,
+     "favorable_limit": 1051,
+     "conservative_limit": 1584
+    },
+    "task_seconds_sum": {
+     "K": 4056.68336830067,
+     "break_even": 4841,
+     "amortized_per_unique": 7.648901829068314,
+     "gain_pct_per_unique": -69.60641052272021,
+     "total_base": 9199.982290297397,
+     "total_new": 11547.07636299869,
+     "net_seconds": -2347.094072701293,
+     "gain_pct_all": -25.511941204241385,
+     "favorable_limit": 4021,
+     "conservative_limit": 6062
+    }
+   },
+   "incl_reference_pct": 4.742783556823722
+  },
+  "H": {
+   "saving": 0.5971672783336404,
+   "actual_pct": 13.988692275007674,
+   "ci": [
+    0.4302820956026912,
+    0.7615079239723198
+   ],
+   "includes_zero": false,
+   "base_hit": 0.9019607843137255,
+   "T_hit": 0.9401960784313725,
+   "cost": {
+    "existing_cache": {
+     "K": 684.4726628952194,
+     "break_even": 1147,
+     "amortized_per_unique": 4.342812902200225,
+     "gain_pct_per_unique": -1.730746979861264,
+     "total_base": 8708.614242498646,
+     "total_new": 8174.86565759324,
+     "net_seconds": 533.7485849054069,
+     "gain_pct_all": 6.128972647573205,
+     "favorable_limit": 899,
+     "conservative_limit": 1591
+    },
+    "from_raw": {
+     "K": 709.1007358952193,
+     "break_even": 1188,
+     "amortized_per_unique": 4.366958071808068,
+     "gain_pct_per_unique": -2.2963495502406728,
+     "total_base": 8708.614242498646,
+     "total_new": 8199.49373059324,
+     "net_seconds": 509.12051190540706,
+     "gain_pct_all": 5.846171362383512,
+     "favorable_limit": 932,
+     "conservative_limit": 1648
+    },
+    "with_dev": {
+     "K": 1059.8097411952913,
+     "break_even": 1775,
+     "amortized_per_unique": 4.710790429945394,
+     "gain_pct_per_unique": -10.350650625803027,
+     "total_base": 8708.614242498646,
+     "total_new": 8550.202735893312,
+     "net_seconds": 158.41150660533503,
+     "gain_pct_all": 1.8190208246023243,
+     "favorable_limit": 1392,
+     "conservative_limit": 2464
+    },
+    "task_seconds_sum": {
+     "K": 4056.68336830067,
+     "break_even": 6794,
+     "amortized_per_unique": 7.648901829068314,
+     "gain_pct_per_unique": -79.17615015201753,
+     "total_base": 8708.614242498646,
+     "total_new": 11547.07636299869,
+     "net_seconds": -2838.4621205000435,
+     "gain_pct_all": -32.59372893850492,
+     "favorable_limit": 5328,
+     "conservative_limit": 9428
+    }
+   },
+   "incl_reference_pct": 2.4710272594993548
+  }
+ },
+ "cost_record": "41c2b813568ddebb6161851ec5bdb2e712dc8677b0a0846cf052b2415787dae8",
+ "goal_table": "af83ef45c8b4e28df2affcec2478d2afd946e415abe39e1a913cc756906cd6c1"
+}

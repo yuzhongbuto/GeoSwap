@@ -1,0 +1,44 @@
+{
+ "phase": "classic_fixed",
+ "freeze": "16bc527ff78527fe40df6a44d0627a05fb496bf8d60e87a2107c283f11f02cf5",
+ "source": "cd2ba731cd3af5f6cffa8459c993ece98ad47a51af981db43777fa1f112252e2",
+ "script": "47bf71ebd57dfa3c5945d30c8e791595867b4d1e08534755db5302fd2ed68dfa",
+ "layout": "9119896d1f586e92ffa0125a71617ef6f4bce9574e3458a0e993d1078732a978",
+ "trials": "d7ad8dd2c0169dfa0473d0ccf466ae70ed2ce0f7a8ec6b6ebd552d42f71ae3d6",
+ "counts": {
+  "F": {
+   "n": 300,
+   "hit": 0,
+   "late": 0,
+   "events": 17867,
+   "no_rank": 0,
+   "no_raw": 0,
+   "total_u": 25049.407709453244,
+   "total_time": 971.352789800847
+  },
+  "H": {
+   "n": 300,
+   "hit": 0,
+   "late": 1,
+   "events": 17907,
+   "no_rank": 0,
+   "no_raw": 0,
+   "total_u": 25048.12743034047,
+   "total_time": 971.601326799253
+  },
+  "T": {
+   "n": 300,
+   "hit": 0,
+   "late": 0,
+   "events": 18566,
+   "no_rank": 0,
+   "no_raw": 0,
+   "total_u": 25142.728905748732,
+   "total_time": 971.3683700996917
+  }
+ },
+ "pairs": 300,
+ "solutions": 900,
+ "max_boundary": 1.0459189070388675e-10,
+ "max_overlap": 0.0
+}

@@ -1,0 +1,61 @@
+{
+ "collect_all": 674.8142766952515,
+ "fit_export": 9.658386199967936,
+ "train_loop": 5.388254399993457,
+ "cache_reconstruction": 24.62807299999986,
+ "existing_cache": 684.4726628952194,
+ "from_raw": 709.1007358952193,
+ "dev": 350.709005300072,
+ "with_dev": 1059.8097411952913,
+ "task_seconds_sum": 4056.68336830067,
+ "targets": {
+  "classic": {
+   "cases": 10,
+   "reference_runs": 50,
+   "solver": 150.00456740000004,
+   "e2e_sum": 162.22072009986732,
+   "by_case": 16.222072009986732,
+   "sha": "a34471cbcf17b0e490bd6cec57a55386b043e12343c1a3723cdeedc1311aa20a"
+  },
+  "jp": {
+   "cases": 1020,
+   "reference_runs": 3060,
+   "solver": 9180.606347300005,
+   "e2e_sum": 11894.98330779944,
+   "by_case": 11.661748340979845,
+   "sha": "8353443741d90b167b038093ea68709d9b7e7fef177c7d4ff1c17f20f66e28bb"
+  }
+ },
+ "classic": {
+  "per_order": 0.6234177283411073,
+  "penalized": 0.6234177283411073,
+  "amortize": {
+   "existing_cache": 1098,
+   "from_raw": 1138,
+   "with_dev": 1700,
+   "task_seconds_sum": 6508
+  },
+  "total_F": 915.652527701459,
+  "total_T": 728.6272091991268,
+  "elapsed_pairs": 300,
+  "amortized_T": 4.79242648364782,
+  "F_hits": 0.9433333333333334,
+  "T_hits": 0.9566666666666667
+ },
+ "jp": {
+  "per_order": 1.0203832722570882,
+  "penalized": 1.0203832722570882,
+  "amortize": {
+   "existing_cache": 671,
+   "from_raw": 695,
+   "with_dev": 1039,
+   "task_seconds_sum": 3976
+  },
+  "total_F": 9525.404340400826,
+  "total_T": 7443.822464996367,
+  "elapsed_pairs": 2040,
+  "amortized_T": 3.996530980829209,
+  "F_hits": 0.8887254901960784,
+  "T_hits": 0.946078431372549
+ }
+}
